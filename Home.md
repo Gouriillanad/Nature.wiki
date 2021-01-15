@@ -12,3 +12,15 @@ _It is a machine used to eliminate data stored on computer and laptop hard drive
 
 [Deguasser information](https://ethw.org/Degaussing?gclid=EAIaIQobChMIiuDcrYSd7gIVDhsrCh06mwCVEAAYAiAAEgKDRfD_BwE)
 
+|Roll no| Name |Marks|                                
+|----|---|---|                                        
+|1|X|15|                                          
+|2|Y|20|      
+|3|Z|25|
+
+
+|Roll no| Percentage |
+|-------|------|
+|1|90%|
+|2|95%|
+
