@@ -9,3 +9,4 @@ _It is a machine used to eliminate data stored on computer and laptop hard drive
 ![The image is of degausser](https://static.bhphoto.com/images/images2500x2500/1477727447_1270017.jpg)
 
 [Deguasser information](https://ethw.org/Degaussing?gclid=EAIaIQobChMIiuDcrYSd7gIVDhsrCh06mwCVEAAYAiAAEgKDRfD_BwE)
+
